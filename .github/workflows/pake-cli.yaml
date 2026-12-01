@@ -14,7 +14,7 @@ on:
         type: choice
         options:
           - "windows-latest"
-          - "macos-latest"
+          - "macos-15"
           - "ubuntu-24.04"
       url:
         description: "Website URL"
